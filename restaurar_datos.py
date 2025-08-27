@@ -5,9 +5,9 @@ import os
 
 # ==== CONFIGURACIÓN ====
 SERVIDOR = "localhost\\SQLEXPRESS"   # Cambia por tu servidor
-BASE_DATOS = "DATOS_PRUEBA"         # Cambia por tu base de datos
+BASE_DATOS = "DATOS_PRUEBA"          # Cambia por tu base de datos
 USUARIO = "sa"                       # Cambia si usas autenticación SQL
-PASSWORD = "Toxopl4smos!s"             # Cambia por tu clave
+PASSWORD = "password"                # Cambia por tu clave
 TABLA_DESTINO = "CLIENTE"            # Tabla donde se insertarán los datos
 
 # ==== FUNCIÓN PRINCIPAL ====
